@@ -1,0 +1,8 @@
+To change the photo in the hero section (top of the website):
+
+1. Save your photo as  hero.jpg  (landscape or square, at least 1200 px wide).
+2. Put it in this "assets" folder, next to the logo files.
+3. Upload the site again. Done.
+
+If hero.jpg is not there, the website shows its built-in photo.
+Tip: use a bright, sharp photo of the pens, books or the shop shelves.
